@@ -1,0 +1,30 @@
+﻿@using FileUpload.Properties
+@model IEnumerable<FileUpload.Models.FilePath>
+@{
+    ViewBag.Title = "Feltöltött fájlok";
+    var downloadUrl = $"{Settings.Default.APIHost}/{Settings.Default.APIRoutePrefix}/{Settings.Default.DownloadRoute}"; // fájlletöltés URL-je
+}
+@section scripts {
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @Scripts.Render("~/bundles/MVCGrid")
+    <script>
+        $(document).ready(function() {
+            $('.mvc-grid').mvcgrid();
+        });
+
+        function fileDownload(storageId, fileName) {
+            window.location.href = '@downloadUrl' +
+                '?downloadFile.storageId=' +
+                storageId +
+                '&downloadFile.fileName=' +
+                encodeURIComponent(fileName);
+        }
+    </script>
+}
+<br />
+<div class='row'>
+    <div class='col-xs-12'>
+        @Html.AjaxGrid(Url.Action("UploadedFilesGrid"))
+    </div>
+</div>

@@ -1,0 +1,16 @@
+﻿@model IEnumerable<FileUpload.Models.FilePath>
+
+@(Html.Grid(Model).Css("tablefixed")
+    .Build(columns =>
+    {
+        columns.Add(model => model.Name).Titled("Név").Css("wordbreak");
+        columns.Add(model => model.HumanReadableSize).Titled("Méret").Css("wordbreak").Css("w90");
+        columns.Add(model => Html.Raw("<div class='text-center'>" +
+            "<button class='btn-sm btn-primary btn' type='button' title='Letöltés' onclick='fileDownload(\"" + model.StorageId + "\", \"" + model.Name + "\")'>" +
+            "<span class='glyphicon-save-file glyphicon'></span>" +
+            "</button>" +
+            "</div>")).Titled("Letöltés").Css("wordbreak").Css("w70");
+    })
+    .Pageable(p => p.RowsPerPage = 5)
+    .Sortable()
+)

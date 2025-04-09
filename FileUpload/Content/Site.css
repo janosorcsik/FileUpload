@@ -1,0 +1,38 @@
+﻿body {
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+/* Set padding to keep content from hitting the edges */
+.body-content {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Override the default bootstrap behavior where horizontal description lists 
+   will truncate terms that are too long to fit in the left column 
+*/
+.dl-horizontal dt { white-space: normal; }
+
+.tablefixed { table-layout: fixed; }
+
+.wordbreak { word-break: break-all; }
+
+.w70 { width: 70px; }
+
+.w90 { width: 90px; }
+
+@media only screen and (max-width: 416px) {
+    #fileUploadTextbox {
+        width: auto;
+        padding-right: 0;
+    }
+}
+
+.progress, .form-group {
+    margin-bottom: 0;
+}
+hr {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.27703.2018
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileUpload", "FileUpload\FileUpload.csproj", "{EECA0BE7-D707-4CB9-863E-CA20FF9BFAD6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileUpload.BackEnd", "FileUpload.BackEnd\FileUpload.BackEnd.csproj", "{C6A79D53-AD85-4DF3-BC64-377ADC30808C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EECA0BE7-D707-4CB9-863E-CA20FF9BFAD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EECA0BE7-D707-4CB9-863E-CA20FF9BFAD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EECA0BE7-D707-4CB9-863E-CA20FF9BFAD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EECA0BE7-D707-4CB9-863E-CA20FF9BFAD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6A79D53-AD85-4DF3-BC64-377ADC30808C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6A79D53-AD85-4DF3-BC64-377ADC30808C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6A79D53-AD85-4DF3-BC64-377ADC30808C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6A79D53-AD85-4DF3-BC64-377ADC30808C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81D154A5-F4C2-43DC-A8B0-DCD96AB4746E}
+	EndGlobalSection
+EndGlobal

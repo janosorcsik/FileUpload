@@ -1,0 +1,27 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="FileUpload.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="ChunksizeInMB" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">1</Value>
+    </Setting>
+    <Setting Name="APIHost" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">http://localhost:15257</Value>
+    </Setting>
+    <Setting Name="APIRoutePrefix" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">api/fileactions</Value>
+    </Setting>
+    <Setting Name="StorageRoute" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">storages</Value>
+    </Setting>
+    <Setting Name="UploadRoute" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">upload</Value>
+    </Setting>
+    <Setting Name="UploadedFilesRoute" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">uploaded</Value>
+    </Setting>
+    <Setting Name="DownloadRoute" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">download</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
